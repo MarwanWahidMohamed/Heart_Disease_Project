@@ -1,3 +1,5 @@
+BY Marwan Wahid
+
 Heart Disease Prediction
 
 This project applies machine learning to the Cleveland Heart Disease dataset.
